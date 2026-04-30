@@ -1,0 +1,11 @@
+## Title: HideUI
+## Author:  Ozzymand
+## Version: 1.0.0
+## APIVersion: 101047 101049
+## SavedVariables: HideUISavedVars
+## OptionalDependsOn: LibAddonMenu-2.0>=40
+
+## Addon:
+HideUI.lua
+AddonMenu.lua
+Bindings.xml
